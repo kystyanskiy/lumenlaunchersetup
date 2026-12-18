@@ -1,7 +1,7 @@
 # Lumen Launcher
 
-Lumen Launcher — файлы для установки.
+Здесь лежат только установочные файлы Lumen Launcher - исходного кода в этом репозитории нет.
 
-Скачать: https://github.com/kystyanskiy/lumenlaunchersetup/releases/latest/download/LumenSetup.exe
+Скачать установщик: https://github.com/kystyanskiy/lumenlaunchersetup/releases/latest/download/LumenSetup.exe
 
-© LumenSMP. Все права защищены.
+© 2026 Kystyanskiy (LumenSMP). Все права защищены.
